@@ -11,6 +11,10 @@ Run `python psm.py` to access a local vault. Windows stores the database under `
 
 Run `python -m unittest discover -s tests -v` to test. Run `.\build.ps1 -Demo` for the sample-only Windows executable or `.\build.ps1` for the regular folder and portable builds. The packager includes ZIP-based Tcl/Tk 9 libraries when present.
 
+## Demo screenshots
+
+On Windows, optionally run `python -m pip install Pillow==12.2.0` followed by `python demo_screenshots.py`. Only the three temporary demo views are saved to `build/demo/`.
+
 ## License
 
 Code and documentation are available under the [MIT License](LICENSE). Third-party components retain their own licenses.

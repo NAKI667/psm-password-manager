@@ -44,6 +44,10 @@ Bu komut iki çıktı üretir:
 - Klasörlü sürüm: `dist\PSM\PSM.exe`
 - Tek dosya taşınabilir sürüm: `dist\PSM-Portable.exe`
 
+## Demo görselleri
+
+Windows üzerinde isteğe bağlı olarak `python -m pip install Pillow==12.2.0` ardından `python demo_screenshots.py` çalıştırın. Araç yalnızca geçici örnek kasanın üç görünümünü `build/demo/` altına kaydeder.
+
 ## Lisans
 
 Kod ve belgeler [MIT Lisansı](LICENSE) kapsamındadır. Üçüncü taraf bileşenlerin kendi lisansları geçerlidir.
